@@ -1,5 +1,9 @@
 # Enterprise LLM Transformer
 
+[![CI](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/actions/workflows/ci.yml)
+
+
+
 ### From Transformer fundamentals to a reviewed support-ticket response
 
 This educational project connects two lectures in one local application. **Lecture 1** classifies a support ticket. **Lecture 2** uses a small decoder to suggest a reply. A reviewer can edit, approve, or reject the suggestion. An approved response is written to a **local SQLite ticket-system table**.
