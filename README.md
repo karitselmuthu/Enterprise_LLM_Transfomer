@@ -1,5 +1,5 @@
 # Enterprise LLM Transformer
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise_LLM_Transfomer?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/languages)
+**Languages:** [![Python 91.9%](https://img.shields.io/badge/Python-91.9%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/languages) [![JavaScript 3.7%](https://img.shields.io/badge/JavaScript-3.7%25-F7DF1E?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/languages) [![HTML 2.5%](https://img.shields.io/badge/HTML-2.5%25-E34F26?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/languages) [![CSS 1.5%](https://img.shields.io/badge/CSS-1.5%25-663399?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/languages) [![Dockerfile 0.5%](https://img.shields.io/badge/Dockerfile-0.5%25-2496ED?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/actions/workflows/ci.yml)
 
