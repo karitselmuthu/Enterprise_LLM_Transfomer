@@ -1,4 +1,5 @@
 # Enterprise LLM Transformer
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise_LLM_Transfomer?style=flat-square)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_LLM_Transfomer/actions/workflows/ci.yml)
 
